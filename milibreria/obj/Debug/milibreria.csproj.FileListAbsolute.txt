@@ -1,0 +1,7 @@
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\bin\Debug\milibreria.exe.config
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\bin\Debug\milibreria.exe
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\bin\Debug\milibreria.pdb
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\obj\Debug\milibreria.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\obj\Debug\milibreria.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\obj\Debug\milibreria.exe
+C:\Users\USER\Desktop\Nueva carpeta\milibreria\milibreria\obj\Debug\milibreria.pdb
